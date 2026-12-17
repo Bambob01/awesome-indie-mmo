@@ -10,7 +10,7 @@ Thanks for helping! Every game, fix and status update makes this list more usefu
 
 That's it. GitHub makes a copy for you automatically.
 
-Not comfortable editing? [Open a "Suggest a game" issue](../../issues/new?template=add-game.yml) instead and someone will add it for you.
+Not comfortable editing? [Open a "Suggest a game" issue](https://github.com/Bambob01/awesome-indie-mmo/issues/new?template=add-game.yml) instead and someone will add it for you.
 
 ## The entry format
 

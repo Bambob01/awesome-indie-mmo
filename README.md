@@ -135,9 +135,9 @@ Tools for building MMOs and other online RPGs. Tags show license, then main lang
 
 ## Contributing
 
-Contributions are welcome, and you don't need to know how to code. Read the [contributing guide](CONTRIBUTING.md), or [suggest a game](../../issues/new?template=add-game.yml) and we'll add it for you.
+Contributions are welcome, and you don't need to know how to code. Read the [contributing guide](CONTRIBUTING.md), or [suggest a game](https://github.com/Bambob01/awesome-indie-mmo/issues/new?template=add-game.yml) and we'll add it for you.
 
-Spotted a dead game, broken link or outdated status? [Let us know](../../issues/new?template=status-update.yml), or fix it directly.
+Spotted a dead game, broken link or outdated status? [Let us know](https://github.com/Bambob01/awesome-indie-mmo/issues/new?template=status-update.yml), or fix it directly.
 
 ## License
 
